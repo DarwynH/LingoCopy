@@ -1,3 +1,4 @@
+// yo was good gang
 import { db, auth } from './firebase';
 import { doc, getDoc, setDoc, updateDoc, collection, query, where, orderBy, onSnapshot, getDocs, writeBatch, increment } from 'firebase/firestore';
 import React, { useState, useEffect, useRef } from 'react';
