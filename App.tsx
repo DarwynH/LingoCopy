@@ -103,8 +103,8 @@ const App: React.FC = () => {
             email: firebaseUser.email || '',
             avatar: firebaseUser.photoURL || `https://api.dicebear.com/7.x/avataaars/svg?seed=${firebaseUser.uid}`,
             bio: '',
-            nativeLanguage: Language.ENGLISH,
-            targetLanguage: Language.SPANISH,
+            nativeLanguage: [Language.ENGLISH],
+            targetLanguage: [Language.SPANISH],
             xp: 0
           };
           setUser(newProfile);
@@ -468,8 +468,8 @@ const App: React.FC = () => {
         avatar: incomingCall.callerAvatar,
         email: '',
         bio: '',
-        nativeLanguage: Language.ENGLISH,
-        targetLanguage: Language.SPANISH
+        nativeLanguage: [Language.ENGLISH],
+        targetLanguage: [Language.SPANISH]
       };
       
       const type = incomingCall.type || 'voice'; 
@@ -490,8 +490,8 @@ const App: React.FC = () => {
         avatar: incomingCall.callerAvatar,
         email: '',
         bio: '',
-        nativeLanguage: Language.ENGLISH,
-        targetLanguage: Language.SPANISH
+        nativeLanguage: [Language.ENGLISH],
+        targetLanguage: [Language.SPANISH]
       };
       await logCallMessageInChat(partner, 'rejected', incomingCall.type, incomingCall.callerId);
       setIncomingCall(null);
